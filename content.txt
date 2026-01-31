@@ -1,0 +1,3 @@
+    colors:
+    MAIN COLOR: #087f5b
+    GREY COLOR: #343a40
